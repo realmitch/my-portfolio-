@@ -1,4 +1,4 @@
-import Header from "./header";
+import Header from "./Header";
 import Hero from "./Hero";
 import About from "./About";
 import Skill from "./Skill";
