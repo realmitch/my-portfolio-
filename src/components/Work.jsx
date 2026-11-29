@@ -1,19 +1,18 @@
 import { project1, project2, project3, project4, project5, project6 } from "../assets/images";
 import ProjectCard from "./ProjectCard";
-import SpinningBadge from "./SpinningBadge"
 
 const works = [
   {
     imgUrl: project1,
     title: 'Full stack music app',
     tags: ['API', 'MVC', 'Development'],
-    projectLink: 'https://musify-5al0.onrender.com/'
+    projectLink: ''
   },
   {
     imgUrl: project2,
     title: 'Nike shopping website',
     tags: ['API', 'SPA'],
-    projectLink: 'https://pixstock-official.vercel.app/'
+    projectLink: ''
   },
   {
     imgUrl: project3,
@@ -31,13 +30,13 @@ const works = [
     imgUrl: project5,
     title: 'eCommerce website',
     tags: ['eCommerce', 'Development'],
-    projectLink: 'https://github.com/codewithsadee/anon-ecommerce-website'
+    projectLink: ''
   },
   {
     imgUrl: project6,
     title: 'Amazon website',
     tags: ['Web-design', 'Development'],
-    projectLink: 'https://github.com/codewithsadee/vcard-personal-portfolio'
+    projectLink: ''
   },
 ];
 
