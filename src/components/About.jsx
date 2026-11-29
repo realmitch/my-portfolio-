@@ -1,5 +1,5 @@
 import { logo, micheal } from "../assets/images";
-import { frame } from "../assets/images";
+import { Frame } from "../assets/images";
 
 const aboutItems = [
   {
@@ -39,7 +39,7 @@ const About = () => {
             ))}
 
             <img
-              src={frame}
+              src={Frame}
               alt="logo"
               width={30}
               height={30}

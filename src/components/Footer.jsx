@@ -1,6 +1,6 @@
 import { logo } from "../assets/images";
 import { ButtonPrimary } from "./Button";
-import { frame } from "../assets/images";
+import { Frame } from "../assets/images";
 
 const sitemap = [
   {
@@ -116,7 +116,7 @@ const Footer = () => {
                  className="logo reveal-up"
                 >
                     <img
-                     src={frame}
+                     src={Frame}
                      width={40}
                      height={40} 
                      alt="frame" 

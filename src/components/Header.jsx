@@ -1,7 +1,7 @@
 import { logo } from "../assets/images"
 import { useState } from "react"
 import Navbar from "./Navbar"
-import { frame } from "../assets/images"
+import { Frame } from "../assets/images"
 
 
 const Header = () => {
@@ -17,7 +17,7 @@ const Header = () => {
           className="logo"
           >
             <img
-             src={frame} 
+             src={Frame} 
              alt="frame" 
              width={40}
              height={40}
