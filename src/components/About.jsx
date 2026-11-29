@@ -1,4 +1,4 @@
-import { logo, micheal } from "../assets/images";
+import { logo, Micheal } from "../assets/images";
 import { Frame } from "../assets/images";
 
 const aboutItems = [

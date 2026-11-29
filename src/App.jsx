@@ -1,6 +1,6 @@
 import { Header, Hero, Process, About, Skill, Work, Review, Contact, Footer } from "./components";
 
-import { micheal } from "./assets/images";
+import { Micheal } from "./assets/images";
 
 import { ReactLenis, useLenis} from 'lenis/react'
 import { gsap } from "gsap";
@@ -42,7 +42,7 @@ const App = () => {
             <div className="sticky top-0 h-screen">
               <div
                 className="absolute inset-0 bg-cover bg-no-repeat bg-[position:65%_top] lg:bg-contain lg:bg-right-top"
-                style={{ backgroundImage: `url(${micheal})` }}
+                style={{ backgroundImage: `url(${Micheal})` }}
               />
               <div className="absolute inset-0 bg-gradient-to-r from-zinc-900/95 via-zinc-900/80 to-zinc-900/60" />
             </div>

@@ -23,7 +23,7 @@ import people4 from './people4.jpg';
 import people5 from './people5.jpg';
 import people6 from './people6.jpg';
 import people7 from './people7.jpg';
-import micheal from './micheal.png';
+import Micheal from './Micheal.png';
 import Frame from './Frame.svg';
 import avatar2 from './avatar2.jpg';
 import client1 from './client1.jpg';
@@ -56,7 +56,7 @@ export {
     people5,
     people6,
     people7,
-    micheal,
+    Micheal,
     Frame,
     avatar2,
     client1,
