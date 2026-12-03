@@ -12,7 +12,7 @@ const works = [
     imgUrl: project2,
     title: 'Nike shopping website',
     tags: ['API', 'SPA'],
-    projectLink: ''
+    projectLink: 'https://nike-website-nine-xi.vercel.app'
   },
   {
     imgUrl: project3,
