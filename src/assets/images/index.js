@@ -16,6 +16,8 @@ import project3 from './project3.jpg';
 import project4 from './project4.jpg';
 import project5 from './project5.jpg';
 import project6 from './project6.jpg';
+import project7 from './project7.jpg';
+import project8 from './project8.jpg';
 import people1 from './people1.jpg';
 import people2 from './people2.jpg';
 import people3 from './people3.jpg';
@@ -49,6 +51,8 @@ export {
     project4,
     project5,
     project6,
+    project7,
+    project8,
     people1,
     people2,
     people3,

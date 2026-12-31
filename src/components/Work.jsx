@@ -1,12 +1,12 @@
-import { project1, project2, project3, project4, project5, project6 } from "../assets/images";
+import { project1, project2, project3, project4, project5, project6, project8 } from "../assets/images";
 import ProjectCard from "./ProjectCard";
 
 const works = [
   {
-    imgUrl: project1,
-    title: 'Full stack music app',
+    imgUrl: project8,
+    title: 'BusinessOS',
     tags: ['API', 'MVC', 'Development'],
-    projectLink: ''
+    projectLink: 'https://businessos-six-kappa.vercel.app/'
   },
   {
     imgUrl: project2,
